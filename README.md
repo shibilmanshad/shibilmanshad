@@ -51,21 +51,54 @@ My current interests sit at the intersection of data analytics, Python, generati
 
 **Data Analyst — Global Medilink, Dubai, UAE**
 *Jun 2026 – Present*
+Working with business and sales datasets to deliver analytical insights, develop predictive models, and support data-driven business planning.
 
-- Collect, clean and transform data from multiple sources with SQL, Excel and Python for accurate reporting and decision-making
-- Build interactive Power BI dashboards and automated reports to track KPIs for stakeholders
-- Run exploratory data analysis to find trends, patterns and anomalies and turn them into actionable insights
-- Write SQL queries to extract, manipulate and validate data from relational databases
-- Work with cross-functional teams to turn business requirements into analytical solutions
+Key Responsibilities & Contributions
+
+Sales Forecasting & Predictive Analytics
+•Analyze historical sales data to identify trends, seasonality, growth patterns, and product-level performance.
+•Develop machine learning models to forecast future sales across different products, outlets, and time periods.
+•Apply and evaluate multiple forecasting approaches, including Random Forest, XGBoost, Linear Regression, Prophet, and LSTM-based Deep Learning models.
+•Train and evaluate predictive models to understand forecasting performance and identify suitable modeling approaches.
+•Translate forecasting results into insights that support sales planning and business decision-making.
+
+Data Science & Data Analytics
+•Perform exploratory data analysis (EDA) to identify patterns, relationships, and business trends.
+•Clean, transform, validate, and prepare raw datasets for analytical and machine learning workflows.
+•Analyze product performance, outlet-level sales, sales quantities, revenue, and business KPIs.
+•Use Python, Pandas, NumPy, and SQL for data processing and analysis.
+
+Business Intelligence & Reporting
+•Develop interactive Power BI dashboards to monitor sales performance and business KPIs.
+•Create analytical reports to communicate trends, performance insights, and forecasting results.
+•Automate repetitive data processing and reporting workflows to improve efficiency.
 
 **Data Analyst — Quadvare Technologies Private Limited, Calicut, India**
 *Nov 2025 – Apr 2026*
+Developed practical experience in Data Analytics and Business Intelligence, working with raw datasets and transforming them into structured, meaningful information to support business reporting and decision-making.
 
-- Collected, analyzed and presented data to support business decisions and operational efficiency
-- Produced analytical reports and dashboards for business and departmental needs
-- Built data visualizations that communicated findings and business performance
-- Identified trends and patterns and gave departments data-driven insights
-- Monitored key data points to support performance evaluation, with attention to accuracy in all outputs
+Key Responsibilities & Contributions
+
+Data Analytics & Data Preprocessing
+•Collected, cleaned, transformed, and prepared raw datasets for analysis and reporting.
+•Worked with Excel, CSV files, and structured datasets to improve data quality and consistency.
+•Performed data preprocessing, data validation, and transformation to prepare datasets for business analysis.
+•Organized business data into meaningful structures for reporting and visualization.
+
+Power BI & Business Intelligence
+•Developed interactive Power BI dashboards to visualize business performance and key performance indicators.
+•Worked with Power Query for data extraction, cleaning, transformation, and preparation.
+•Used DAX to create calculated columns, measures, and business performance metrics.
+•Developed sales dashboards and reports to monitor business performance and identify trends.
+
+Reporting & Automation
+•Worked on automating repetitive data processing and reporting activities.
+•Improved reporting workflows through structured data preparation and automation techniques.
+•Transformed raw business data into meaningful visual reports to support decision-making.
+
+Website Development
+•Gained practical exposure to website creation and development.
+•Worked on developing web-based solutions and understanding website structure and functionality.
 
 ## 🚀 Featured Projects
 
