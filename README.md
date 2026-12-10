@@ -51,13 +51,15 @@ My current interests sit at the intersection of data analytics, Python, generati
 
 **Data Analyst — Global Medilink, Dubai, UAE**
 *Jun 2026 – Present*
+
+
 Working with business and sales datasets to deliver analytical insights, develop predictive models, and support data-driven business planning.
 
 Key Responsibilities & Contributions
 
 Sales Forecasting & Predictive Analytics
-•Analyze historical sales data to identify trends, seasonality, growth patterns, and product-level performance.
-•Develop machine learning models to forecast future sales across different products, outlets, and time periods.
+- Analyze historical sales data to identify trends, seasonality, growth patterns, and product-level performance.
+- Develop machine learning models to forecast future sales across different products, outlets, and time periods.
 •Apply and evaluate multiple forecasting approaches, including Random Forest, XGBoost, Linear Regression, Prophet, and LSTM-based Deep Learning models.
 •Train and evaluate predictive models to understand forecasting performance and identify suitable modeling approaches.
 •Translate forecasting results into insights that support sales planning and business decision-making.
