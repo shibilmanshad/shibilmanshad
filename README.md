@@ -51,29 +51,11 @@ My current interests sit at the intersection of data analytics, Python, generati
 
 **Data Analyst — Global Medilink, Dubai, UAE**
 *Jun 2026 – Present*
-
-
-Working with business and sales datasets to deliver analytical insights, develop predictive models, and support data-driven business planning.
-
-Key Responsibilities & Contributions
-
-Sales Forecasting & Predictive Analytics
-- Analyze historical sales data to identify trends, seasonality, growth patterns, and product-level performance.
-- Develop machine learning models to forecast future sales across different products, outlets, and time periods.
-•Apply and evaluate multiple forecasting approaches, including Random Forest, XGBoost, Linear Regression, Prophet, and LSTM-based Deep Learning models.
-•Train and evaluate predictive models to understand forecasting performance and identify suitable modeling approaches.
-•Translate forecasting results into insights that support sales planning and business decision-making.
-
-Data Science & Data Analytics
-•Perform exploratory data analysis (EDA) to identify patterns, relationships, and business trends.
-•Clean, transform, validate, and prepare raw datasets for analytical and machine learning workflows.
-•Analyze product performance, outlet-level sales, sales quantities, revenue, and business KPIs.
-•Use Python, Pandas, NumPy, and SQL for data processing and analysis.
-
-Business Intelligence & Reporting
-•Develop interactive Power BI dashboards to monitor sales performance and business KPIs.
-•Create analytical reports to communicate trends, performance insights, and forecasting results.
-•Automate repetitive data processing and reporting workflows to improve efficiency.
+- Collect, clean and transform data from multiple sources with SQL, Excel and Python for accurate reporting and decision-making
+- Build interactive Power BI dashboards and automated reports to track KPIs for stakeholders
+- Run exploratory data analysis to find trends, patterns and anomalies and turn them into actionable insights
+- Write SQL queries to extract, manipulate and validate data from relational databases
+- Work with cross-functional teams to turn business requirements into analytical solutions
 
 **Data Analyst — Quadvare Technologies Private Limited, Calicut, India**
 *Nov 2025 – Apr 2026*
