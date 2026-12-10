@@ -59,30 +59,11 @@ My current interests sit at the intersection of data analytics, Python, generati
 
 **Data Analyst — Quadvare Technologies Private Limited, Calicut, India**
 *Nov 2025 – Apr 2026*
-Developed practical experience in Data Analytics and Business Intelligence, working with raw datasets and transforming them into structured, meaningful information to support business reporting and decision-making.
-
-Key Responsibilities & Contributions
-
-Data Analytics & Data Preprocessing
-•Collected, cleaned, transformed, and prepared raw datasets for analysis and reporting.
-•Worked with Excel, CSV files, and structured datasets to improve data quality and consistency.
-•Performed data preprocessing, data validation, and transformation to prepare datasets for business analysis.
-•Organized business data into meaningful structures for reporting and visualization.
-
-Power BI & Business Intelligence
-•Developed interactive Power BI dashboards to visualize business performance and key performance indicators.
-•Worked with Power Query for data extraction, cleaning, transformation, and preparation.
-•Used DAX to create calculated columns, measures, and business performance metrics.
-•Developed sales dashboards and reports to monitor business performance and identify trends.
-
-Reporting & Automation
-•Worked on automating repetitive data processing and reporting activities.
-•Improved reporting workflows through structured data preparation and automation techniques.
-•Transformed raw business data into meaningful visual reports to support decision-making.
-
-Website Development
-•Gained practical exposure to website creation and development.
-•Worked on developing web-based solutions and understanding website structure and functionality.
+- Collected, analyzed and presented data to support business decisions and operational efficiency
+- Produced analytical reports and dashboards for business and departmental needs
+- Built data visualizations that communicated findings and business performance
+- Identified trends and patterns and gave departments data-driven insights
+- Monitored key data points to support performance evaluation, with attention to accuracy in all outputs
 
 ## 🚀 Featured Projects
 
